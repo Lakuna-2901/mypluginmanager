@@ -2,7 +2,8 @@ main: ledennis.mypluginmanager.MyPluginManager
 
 name: myPluginManager
 author: LeDennis32
-version: 2.0
+version: 2.0-lakuna.1
+api-version: '1.21'
 description: Plugin for managing your plugins.
 
 commands:
